@@ -1,0 +1,17 @@
+command_id: 770.778.22BC10|fc=1
+test_cases:
+- expected_values:
+    NIROEV_LIGHTS_CODE: 13
+  response: |-
+    778100B62BC100F2C0C
+    7782110D0201000AAAA
+- expected_values:
+    NIROEV_LIGHTS_CODE: 14
+  response: |-
+    778100B62BC100F2C0C
+    7782110E0201000AAAA
+- expected_values:
+    NIROEV_LIGHTS_CODE: 15
+  response: |-
+    778100B62BC100F2C0C
+    7782110F0201000AAAA
