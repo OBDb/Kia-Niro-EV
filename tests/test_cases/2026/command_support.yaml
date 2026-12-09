@@ -28,4 +28,4 @@ unsupported_commands_by_ecu:
   - 686A.010D|p=9141-2:VSS
   - 686A.0111|p=9141-2:TP
   "7E2":
-  - 7E2.7EA.2101:NIROEV_VSS
+  - 7E2.7EA.2101
