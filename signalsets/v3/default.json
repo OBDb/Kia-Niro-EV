@@ -254,7 +254,7 @@
     {"id": "NIROEV_RR_TP", "path": "Tires",  "fmt": {"bix": 96,  "len": 8, "max": 3.51,             "mul": 0.01378952,             "unit": "bars"    }, "name": "Rear right tire pressure",     "suggestedMetric": "rearRightTirePressure"},
     {"id": "NIROEV_RR_TT", "path": "Engine", "fmt": {"bix": 104, "len": 8, "max": 205,  "min": -50,                    "add": -50, "unit": "celsius" }, "name": "Rear right tire temperature",  "suggestedMetric": "rearRightTireTemperature"}
   ]},
-{ "hdr": "7E2", "rax": "7EA", "cmd": {"21": "01"}, "freq": 0.25, "dbgfilter": { "to": 2018, "from": 2023 },
+{ "hdr": "7E2", "rax": "7EA", "cmd": {"21": "01"}, "freq": 0.25, "filter": { "to": 2022, "from": 2027 }, "dbgfilter": { "to": 2018 },
   "signals": [
     {"id": "NIROEV_VSS", "path": "Movement", "fmt": {"bix": 104, "len": 16, "blsb": true, "max": 180, "min": -180, "div": 100, "sign": true, "unit": "milesPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed", "description": "Current vehicle speed."}
   ]},
