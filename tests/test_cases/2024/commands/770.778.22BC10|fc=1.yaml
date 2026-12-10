@@ -4,12 +4,32 @@ test_cases:
     NIROEV_LIGHTS_CODE: 13
   response: |-
     778100B62BC100F2C0C
+    7782110D0200000AAAA
+- expected_values:
+    NIROEV_LIGHTS_CODE: 13
+  response: |-
+    778100B62BC100F2C0C
     7782110D0201000AAAA
 - expected_values:
     NIROEV_LIGHTS_CODE: 14
   response: |-
     778100B62BC100F2C0C
+    7782110E0200000AAAA
+- expected_values:
+    NIROEV_LIGHTS_CODE: 14
+  response: |-
+    778100B62BC100F2C0C
     7782110E0201000AAAA
+- expected_values:
+    NIROEV_LIGHTS_CODE: 15
+  response: |-
+    778100B62BC100F2C0C
+    7782110F0000000AAAA
+- expected_values:
+    NIROEV_LIGHTS_CODE: 15
+  response: |-
+    778100B62BC100F2C0C
+    7782110F0200000AAAA
 - expected_values:
     NIROEV_LIGHTS_CODE: 15
   response: |-

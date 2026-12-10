@@ -1,6 +1,12 @@
 command_id: 7A0.7A8.22B009
 test_cases:
 - expected_values:
+    NIROEV_PARKING_SENS_REAR: 0
+    NIROEV_PARKING_SENS_REAR_CENTER: 0
+  response: |-
+    7A8100B62B009988898
+    7A8218800000000AAAA
+- expected_values:
     NIROEV_PARKING_SENS_REAR: 8
     NIROEV_PARKING_SENS_REAR_CENTER: 0
   response: |-
