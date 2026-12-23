@@ -1,0 +1,17 @@
+command_id: 770.778.22BC05
+test_cases:
+- expected_values:
+    NIROEV_HAZARD_SW: 1
+  response: |-
+    778100B62BC05BF1320
+    778210001000000AAAA
+- expected_values:
+    NIROEV_HAZARD_SW: 1
+  response: |-
+    778100B62BC05BF1320
+    778210001400000AAAA
+- expected_values:
+    NIROEV_HAZARD_SW: 81
+  response: |-
+    778100B62BC05BF1320
+    778210051400000AAAA

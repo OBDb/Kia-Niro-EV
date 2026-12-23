@@ -1,0 +1,12 @@
+command_id: 770.778.22BC07
+test_cases:
+- expected_values:
+    NIROEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070849D0
+    778210000100100AAAA
+- expected_values:
+    NIROEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070849D0
+    778210000100900AAAA
