@@ -1,0 +1,13 @@
+# Synthetic first-generation e-Niro decoder cases.
+command_id: 7A0.7A8.22B00E|fc=1
+test_cases:
+- expected_values:
+    NIROEV_CHARGE_DOOR_FLAG: 0
+  response: |-
+    7A8100B62B00E000000
+    7A82100E0000000AAAA
+- expected_values:
+    NIROEV_CHARGE_DOOR_FLAG: 1
+  response: |-
+    7A8100B62B00E000000
+    7A8210030000000AAAA

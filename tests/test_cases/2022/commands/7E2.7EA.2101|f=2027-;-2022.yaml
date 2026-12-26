@@ -1,18 +1,22 @@
 command_id: 7E2.7EA.2101|f=2027-;-2022
 test_cases:
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 0
   response: "7EA 10 18 61 01 FF F8 00 00 \n7EA 21 09 28 59 47 06 39 03 \n7EA 22 00
     00 00 00 2C 77 34 \n7EA 23 04 08 08 05 00 00 00 "
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 0
   response: "7EA 10 18 61 01 FF F8 00 00 \n7EA 21 09 28 59 47 06 39 03 \n7EA 22 00
     00 00 00 4F 77 34 \n7EA 23 04 08 08 05 00 00 00 "
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 21.29
   response: "7EA 10 18 61 01 FF F8 00 00 \n7EA 21 09 28 5A D8 0B E3 05 \n7EA 22 D6
     23 51 08 07 77 34 \n7EA 23 04 08 08 05 00 00 00 "
 - expected_values:
+    NIROEV_SELECTOR_CODE: 1
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -20,6 +24,7 @@ test_cases:
     7EA22000000003A6C34
     7EA2304202005000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 1
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -27,6 +32,7 @@ test_cases:
     7EA2200000000A87734
     7EA2304202005000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 2
     NIROEV_VSS: -2.22
   response: |-
     7EA10186101FFF80000
@@ -34,6 +40,7 @@ test_cases:
     7EA22000022FF046E34
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 4
     NIROEV_VSS: -3.27
   response: |-
     7EA10186101FFF80000
@@ -41,6 +48,7 @@ test_cases:
     7EA220000B9FEA37134
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 3.19
   response: |-
     7EA10186101FFF80000
@@ -48,6 +56,7 @@ test_cases:
     7EA225A0E3F01747634
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 9.84
   response: |-
     7EA10186101FFF80000
@@ -55,6 +64,7 @@ test_cases:
     7EA222413D8039D7234
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 1
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -62,6 +72,7 @@ test_cases:
     7EA2200000000BA7700
     7EA2307202005000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 1
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -69,6 +80,7 @@ test_cases:
     7EA22000000002F7534
     7EA2304202005000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 1
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -76,6 +88,7 @@ test_cases:
     7EA2200000000FF7634
     7EA2304202005000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 1
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -83,6 +96,7 @@ test_cases:
     7EA2200000000007734
     7EA2304202005000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 1
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -90,6 +104,7 @@ test_cases:
     7EA22000000008A6400
     7EA2300202005000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 1
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -97,6 +112,7 @@ test_cases:
     7EA22000000009A6000
     7EA2300202005000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 1
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -104,6 +120,7 @@ test_cases:
     7EA2200000000DD6A00
     7EA2300202005000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 2
     NIROEV_VSS: -1.26
   response: |-
     7EA10186101FFF80000
@@ -111,6 +128,7 @@ test_cases:
     7EA22000082FFE57634
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 62.23
   response: |-
     7EA10186101FFF80000
@@ -118,6 +136,7 @@ test_cases:
     7EA22FC0C4F18507334
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 26.9
   response: |-
     7EA10186101FFF80000
@@ -125,6 +144,7 @@ test_cases:
     7EA220000820AEA7536
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: -0.01
   response: |-
     7EA10186101FFF80000
@@ -132,6 +152,7 @@ test_cases:
     7EA220000FFFF347336
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 30.14
   response: |-
     7EA10186101FFF80000
@@ -139,6 +160,7 @@ test_cases:
     7EA22FA64C60B3B7734
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 74.08
   response: |-
     7EA10186101FFF80000
@@ -146,6 +168,7 @@ test_cases:
     7EA22AE4BF01C766D34
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 30.45
   response: |-
     7EA10186101FFF80000
@@ -153,6 +176,7 @@ test_cases:
     7EA220068E50B937634
     7EA2304080805000000
 - expected_values:
+    NIROEV_SELECTOR_CODE: 8
     NIROEV_VSS: 64.47
   response: |-
     7EA10186101FFF80000

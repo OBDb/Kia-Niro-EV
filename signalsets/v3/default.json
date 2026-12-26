@@ -92,7 +92,18 @@
   ]},
 { "hdr": "770", "rax": "778", "cmd": {"22": "BC03"}, "freq": 1, "dbgfilter": { "to": 2021, "years": [2023], "from": 2025 },
   "signals": [
-    {"id": "NIROEV_LOW_BEAMS", "path": "Lights", "fmt": {"bix": 48, "len": 8, "max": 255, "unit": "scalar" }, "name": "Low beams"}
+    {"id": "NIROEV_TAILGATE_FLAG", "path": "Doors",     "fmt": {"bix": 32, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Tailgate switch flag",           "hidden": true},
+    {"id": "NIROEV_DOOR_DRV_F",    "path": "Doors",     "fmt": {"bix": 34, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Driver-side front door flag",    "hidden": true},
+    {"id": "NIROEV_DOOR_OPP_F",    "path": "Doors",     "fmt": {"bix": 35, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Passenger-side front door flag", "hidden": true},
+    {"id": "NIROEV_LOCK_OPP_R",    "path": "Doors",     "fmt": {"bix": 36, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Passenger-side rear lock flag",  "hidden": true},
+    {"id": "NIROEV_DOOR_OPP_R",    "path": "Doors",     "fmt": {"bix": 37, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Passenger-side rear door flag",  "hidden": true},
+    {"id": "NIROEV_LOCK_DRV_R",    "path": "Doors",     "fmt": {"bix": 38, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Driver-side rear lock flag",     "hidden": true},
+    {"id": "NIROEV_DOOR_DRV_R",    "path": "Doors",     "fmt": {"bix": 39, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Driver-side rear door flag",     "hidden": true},
+    {"id": "NIROEV_IGN_CODE",      "path": "Engine",    "fmt": {"bix": 41, "len": 2, "max": 3,   "unit": "scalar" }, "name": "Ignition flags",                 "description": "Any nonzero code is an experimental vehicle-on indication.", "hidden": true},
+    {"id": "NIROEV_BELT_PASS",     "path": "Seatbelts", "fmt": {"bix": 45, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Front passenger belt flag",      "hidden": true},
+    {"id": "NIROEV_BELT_DRV",      "path": "Seatbelts", "fmt": {"bix": 46, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Driver belt flag",               "hidden": true},
+    {"id": "NIROEV_HOOD_FLAG",     "path": "Doors",     "fmt": {"bix": 47, "len": 1, "max": 1,   "unit": "scalar" }, "name": "Hood switch flag",               "hidden": true},
+    {"id": "NIROEV_LOW_BEAMS",     "path": "Lights",    "fmt": {"bix": 48, "len": 8, "max": 255, "unit": "scalar" }, "name": "Low beams"}
   ]},
 { "hdr": "770", "rax": "778", "cmd": {"22": "BC04"}, "freq": 1, "dbgfilter": { "to": 2021, "years": [2023], "from": 2025 },
   "signals": [
@@ -114,7 +125,8 @@
   ]},
 { "hdr": "770", "rax": "778", "cmd": {"22": "BC07"}, "freq": 1, "dbgfilter": { "to": 2021, "years": [2023], "from": 2025 },
   "signals": [
-    {"id": "NIROEV_DEFOG_LIGHT", "path": "Lights", "fmt": {"bix": 47, "len": 1, "max": 1, "unit": "offon" }, "name": "Defog light"}
+    {"id": "NIROEV_REAR_DEFOG_FLAG", "path": "Climate", "fmt": {"bix": 46, "len": 1, "max": 1, "unit": "scalar" }, "name": "Rear defogger flag", "description": "Candidate heater flag adjacent to the defog lamp. Mirror heating is unverified.", "hidden": true},
+    {"id": "NIROEV_DEFOG_LIGHT",     "path": "Lights",  "fmt": {"bix": 47, "len": 1, "max": 1, "unit": "offon"  }, "name": "Defog light"}
   ]},
 { "hdr": "770", "rax": "778", "cmd": {"22": "BC08"}, "freq": 2, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
@@ -142,6 +154,10 @@
 { "hdr": "7A0", "rax": "7A8", "fcm1": true, "cmd": {"22": "B00C"}, "freq": 5, "dbgfilter": { "to": 2021, "years": [2023], "from": 2025 },
   "signals": [
     {"id": "NIROEV_HEATED_WHEEL", "path": "Climate", "fmt": {"bix": 34, "len": 1, "max": 1, "unit": "offon" }, "name": "Heated steering wheel"}
+  ]},
+{ "hdr": "7A0", "rax": "7A8", "fcm1": true, "dbg": true, "cmd": {"22": "B00E"}, "freq": 10, "filter": { "from": 2019, "to": 2022 },
+  "signals": [
+    {"id": "NIROEV_CHARGE_DOOR_FLAG", "path": "Doors", "fmt": {"bix": 35, "len": 1, "max": 1, "unit": "scalar" }, "name": "Charge port door flag"}
   ]},
 { "hdr": "7A0", "rax": "7A8", "fcm1": true, "cmd": {"22": "C002"}, "freq": 60, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
@@ -229,10 +245,12 @@
   ]},
 { "hdr": "7D1", "rax": "7D9", "cmd": {"22": "C101"}, "freq": 0.25, "dbgfilter": { "to": 2021, "years": [2023], "from": 2025 },
   "signals": [
-    {"id": "NIROEV_FL_WHEEL_VSS", "path": "Tires", "fmt": {"bix": 88,  "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
-    {"id": "NIROEV_FR_WHEEL_VSS", "path": "Tires", "fmt": {"bix": 96,  "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
-    {"id": "NIROEV_RL_WHEEL_VSS", "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
-    {"id": "NIROEV_RR_WHEEL_VSS", "path": "Tires", "fmt": {"bix": 112, "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
+    {"id": "NIROEV_FL_WHEEL_VSS", "path": "Tires",    "fmt": {"bix": 88,  "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
+    {"id": "NIROEV_FR_WHEEL_VSS", "path": "Tires",    "fmt": {"bix": 96,  "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
+    {"id": "NIROEV_RL_WHEEL_VSS", "path": "Tires",    "fmt": {"bix": 104, "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
+    {"id": "NIROEV_RR_WHEEL_VSS", "path": "Tires",    "fmt": {"bix": 112, "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"},
+    {"id": "NIROEV_TCS_FLAG",     "path": "Movement", "fmt": {"bix": 145, "len": 1, "max": 1,   "unit": "scalar"            }, "name": "Traction control indication", "description": "Candidate status bit. Meaning and polarity need confirmation.", "hidden": true},
+    {"id": "NIROEV_HAZARD_FLAG",  "path": "Movement", "fmt": {"bix": 153, "len": 1, "max": 1,   "unit": "scalar"            }, "name": "Hazard indication",           "description": "Candidate status bit. Meaning and polarity need confirmation.", "hidden": true}
   ]},
 { "hdr": "7D4", "rax": "7DC", "dbg": true, "cmd": {"21": "01"}, "freq": 0.25,
   "signals": [
@@ -256,7 +274,8 @@
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"21": "01"}, "freq": 0.25, "filter": { "to": 2022, "from": 2027 }, "dbgfilter": { "to": 2018 },
   "signals": [
-    {"id": "NIROEV_VSS", "path": "Movement", "fmt": {"bix": 104, "len": 16, "blsb": true, "max": 180, "min": -180, "div": 100, "sign": true, "unit": "milesPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed", "description": "Current vehicle speed."}
+    {"id": "NIROEV_SELECTOR_CODE", "path": "Transmission", "fmt": {"bix": 44,  "len": 4,  "max": 15,                                                       "unit": "scalar" },                     "name": "Selector code", "description": "Candidate codes 1 park, 2 reverse, 4 neutral and 8 drive. Other codes are unclassified.", "hidden": true},
+    {"id": "NIROEV_VSS",           "path": "Movement",     "fmt": {"bix": 104, "len": 16, "blsb": true, "max": 180, "min": -180, "div": 100, "sign": true,                  "unit": "milesPerHour" },                       "name": "Vehicle speed",                                                                                  "suggestedMetric": "speed", "description": "Current vehicle speed."}
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"21": "02"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
@@ -825,11 +844,17 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"21": "01"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
-    {"id": "NIROEV_ON_BOARD_CHARGER_V",         "path": "Battery", "fmt": {"bix": 72,  "len": 8, "max": 652,              "mul": 64, "div": 25,              "unit": "volts"   }, "name": "On-board charger charger AC input voltage, RMS"},
-    {"id": "NIROEV_ON_BOARD_CHARGER_T",         "path": "Battery", "fmt": {"bix": 104, "len": 8, "max": 155, "min": -100,                       "add": -100, "unit": "celsius" }, "name": "On-board charger charger temperature a"},
-    {"id": "NIROEV_ON_BOARD_CHARGER",           "path": "Battery", "fmt": {"bix": 200, "len": 8, "max": 652,              "mul": 64, "div": 25,              "unit": "amps"    }, "name": "On-board charger charger AC input current, RMS"},
-    {"id": "NIROEV_ON_BOARD_CHARGER_CHARGER_V", "path": "Battery", "fmt": {"bix": 304, "len": 8, "max": 552, "min": -100, "mul": 64, "div": 25, "add": -100, "unit": "volts"   }, "name": "On-board charger charger AC input voltage, instant"},
-    {"id": "NIROEV_ON_BOARD_CHARGER_T_B",       "path": "Battery", "fmt": {"bix": 336, "len": 8, "max": 155, "min": -100,                       "add": -100, "unit": "celsius" }, "name": "On-board charger charger temperature b"}
+    {"id": "NIROEV_ON_BOARD_CHARGER_V",         "path": "Battery",          "fmt": {"bix": 72,  "len": 8,  "max": 652,                 "mul": 64, "div": 25,                                 "unit": "volts"   }, "name": "On-board charger charger AC input voltage, RMS"},
+    {"id": "NIROEV_ON_BOARD_CHARGER_T",         "path": "Battery",          "fmt": {"bix": 104, "len": 8,  "max": 155,    "min": -100,                       "add": -100,                    "unit": "celsius" }, "name": "On-board charger charger temperature a"},
+    {"id": "NIROEV_ON_BOARD_CHARGER",           "path": "Battery",          "fmt": {"bix": 200, "len": 8,  "max": 652,                 "mul": 64, "div": 25,                                 "unit": "amps"    }, "name": "On-board charger charger AC input current, RMS"},
+    {"id": "NIROEV_ON_BOARD_CHARGER_CHARGER_V", "path": "Battery",          "fmt": {"bix": 304, "len": 8,  "max": 552,    "min": -100, "mul": 64, "div": 25, "add": -100,                    "unit": "volts"   }, "name": "On-board charger charger AC input voltage, instant"},
+    {"id": "NIROEV_ON_BOARD_CHARGER_T_B",       "path": "Battery",          "fmt": {"bix": 336, "len": 8,  "max": 155,    "min": -100,                       "add": -100,                    "unit": "celsius" }, "name": "On-board charger charger temperature b"},
+    {"id": "NIROEV_OBC_AC_V_BYTE",              "path": "Battery.Charging", "fmt": {"bix": 360, "len": 8,  "max": 255,                                                                       "unit": "volts"   }, "name": "Charger AC voltage byte",                            "description": "Candidate input channel. Compare during AC charging with a known line voltage.", "hidden": true},
+    {"id": "NIROEV_OBC_PACK_V",                 "path": "Battery.Charging", "fmt": {"bix": 392, "len": 16, "max": 6553.5,                         "div": 10,              "nullmax": 6553.5, "unit": "volts"   }, "name": "Charger battery voltage",                            "hidden": true}
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"21": "03"}, "freq": 60, "filter": { "from": 2019, "to": 2022 },
+  "signals": [
+    {"id": "NIROEV_OBC_AC_I_2103", "path": "Battery.Charging", "fmt": {"bix": 32, "len": 16, "max": 655.35, "div": 100, "nullmax": 655.35, "unit": "amps" }, "name": "Charger AC current (2103)", "description": "First-generation e-Niro candidate. Compare with the charging station under load."}
   ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "E001"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
