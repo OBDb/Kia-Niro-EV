@@ -1,0 +1,23 @@
+# Synthetic first-generation e-Niro decoder cases.
+command_id: 7E5.7ED.2103
+test_cases:
+- expected_values:
+    NIROEV_OBC_AC_I_2103: 0
+  response: |-
+    7ED100D610300000000
+    7ED2100000000000000
+- expected_values:
+    NIROEV_OBC_AC_I_2103: 15.87
+  response: |-
+    7ED100D610300000000
+    7ED2106330000000000
+- expected_values:
+    NIROEV_OBC_AC_I_2103: 327.69
+  response: |-
+    7ED100D610300000000
+    7ED2180010000000000
+- expected_values:
+    NIROEV_OBC_AC_I_2103: null
+  response: |-
+    7ED100D610300000000
+    7ED21FFFF0000000000

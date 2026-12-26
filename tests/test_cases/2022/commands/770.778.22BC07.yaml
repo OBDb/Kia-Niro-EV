@@ -2,11 +2,20 @@ command_id: 770.778.22BC07
 test_cases:
 - expected_values:
     NIROEV_DEFOG_LIGHT: 0
+    NIROEV_REAR_DEFOG_FLAG: 0
   response: |-
     778100B62BC070849D0
     778210000100100AAAA
 - expected_values:
     NIROEV_DEFOG_LIGHT: 0
+    NIROEV_REAR_DEFOG_FLAG: 0
   response: |-
     778100B62BC070849D0
     778210000100900AAAA
+# Synthetic heater flag set independently of the lamp.
+- expected_values:
+    NIROEV_DEFOG_LIGHT: 0
+    NIROEV_REAR_DEFOG_FLAG: 1
+  response: |-
+    778100B62BC070849D0
+    778210000020100AAAA
