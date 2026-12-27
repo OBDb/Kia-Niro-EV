@@ -1,6 +1,7 @@
 command_id: 7E2.7EA.2101|f=2027-;-2022
 test_cases:
 - expected_values:
+    NIROEV_GEAR: PARK
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -8,6 +9,7 @@ test_cases:
     7EA2200000000596F34
     7EA2304202005000000
 - expected_values:
+    NIROEV_GEAR: PARK
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -15,6 +17,7 @@ test_cases:
     7EA2200000000536F34
     7EA2304202005000000
 - expected_values:
+    NIROEV_GEAR: PARK
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -22,6 +25,7 @@ test_cases:
     7EA22000000005C6F34
     7EA2304202005000000
 - expected_values:
+    NIROEV_GEAR: PARK
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -29,6 +33,7 @@ test_cases:
     7EA2200000000516F34
     7EA2304202005000000
 - expected_values:
+    NIROEV_GEAR: PARK
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -36,6 +41,7 @@ test_cases:
     7EA22000000004F6F34
     7EA2304202005000000
 - expected_values:
+    NIROEV_GEAR: PARK
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
@@ -43,6 +49,7 @@ test_cases:
     7EA2200000000566F34
     7EA2304202005000000
 - expected_values:
+    NIROEV_GEAR: PARK
     NIROEV_VSS: 0
   response: |-
     7EA10186101FFF80000
