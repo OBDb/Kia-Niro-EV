@@ -15,3 +15,8 @@ test_cases:
   response: |-
     778100B62BC05BF1320
     778210051400000AAAA
+- expected_values:
+    NIROEV_HAZARD_SW: 161
+  response: |-
+    778100B62BC05BF1320
+    7782100A1400000AAAA
