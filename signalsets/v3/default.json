@@ -155,7 +155,7 @@
   "signals": [
     {"id": "NIROEV_HEATED_WHEEL", "path": "Climate", "fmt": {"bix": 34, "len": 1, "max": 1, "unit": "offon" }, "name": "Heated steering wheel"}
   ]},
-{ "hdr": "7A0", "rax": "7A8", "fcm1": true, "dbg": true, "cmd": {"22": "B00E"}, "freq": 5,
+{ "hdr": "7A0", "rax": "7A8", "fcm1": true, "cmd": {"22": "B00E"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "NIROEV_CHARGE_DOOR", "path": "Doors", "fmt": {"bix": 35, "len": 1, "max": 1, "unit": "noyes" }, "name": "Charge port door open?"}
   ]},
